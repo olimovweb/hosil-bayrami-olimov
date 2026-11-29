@@ -1,0 +1,501 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fcf8f3;
+}
+
+/* Asosiy Header (Logotip va menyuni bir qatorga qo'yish uchun) */
+.site-header {
+  background-color: #ffffff;
+  padding: 15px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo stili */
+.site-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #ff9800, #e65100);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 4px 10px rgba(230, 81, 0, 0.3);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #2c3e50;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.logo-subtitle {
+  font-size: 12px;
+  font-weight: 500;
+  color: #e65100;
+  letter-spacing: 1px;
+}
+
+/* Menyu (Navbar) stili */
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #4a5568;
+  font-size: 15px;
+  font-weight: 600;
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #e65100;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #e65100;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after {
+  width: 100%;
+}
+
+/* Aloqa tugmasi */
+.main-nav a.nav-btn {
+  background: linear-gradient(135deg, #ff9800, #e65100);
+  color: #ffffff;
+  padding: 8px 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(230, 81, 0, 0.25);
+}
+
+.main-nav a.nav-btn::after {
+  display: none;
+}
+
+.main-nav a.nav-btn:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+.bosh-sahifa {
+  width: 100%;
+  height: 700px;
+  justify-content: center;
+  background-image: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1920&auto=format&fit=crop");
+}
+.head-h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ff9800;
+  text-shadow: #000000;
+}
+.bosh-sahifa {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1920&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 40px;
+}
+
+/* Body va umumiy tozalash */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION - Rasm to'liq ekranni egallaydi, qora hoshiyasiz */
+.hero-section {
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  color: #ffcc00;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.hero-section h1 {
+  font-size: 40px;
+  max-width: 750px;
+  line-height: 1.3;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.hero-section h1 span {
+  color: #ff9900;
+}
+
+.hero-section p {
+  font-size: 16px;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #f0f0f0;
+  margin-bottom: 25px;
+}
+
+/* Tugma */
+.btn {
+  display: inline-block;
+  background: #ff9900;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.btn:hover {
+  background: #e68a00;
+}
+
+/* Statistika kartochkalari (Sodda shaffof bloklar) */
+.stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 15px 20px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.stat-box h2 {
+  margin: 0;
+  color: #ffcc00;
+  font-size: 24px;
+}
+
+.stat-box p {
+  margin: 5px 0 0 0;
+  font-size: 13px;
+  color: #ddd;
+}
+
+.anana-text {
+  display: flex;
+  justify-content: center;
+  color: #e68a00;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text: center;
+}
+.cardlarni-otasi {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 20px; /* Burchaklarni yumaloqlash */
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Yumshoq soya */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: none;
+}
+
+.card-1:hover,
+.card-2:hover,
+.card-3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.card-qovun {
+  width: 60px;
+  height: 60px;
+  background-color: #fff3e0;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 24px; /* Emojini kattaroq qilish uchun */
+}
+
+.card-text {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.card-1 p,
+.card-2 p,
+.card-3 p {
+  font-size: 15px;
+  color: #555555;
+  line-height: 1.6;
+}
+
+/* Bo'lim sarlavhasi */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #e68a00;
+  margin: 40px 0 20px 0;
+  font-weight: 700;
+}
+
+.nematlar-otasi {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.nemat-card {
+  width: 250px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.nemat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.nemat-icon {
+  width: 70px;
+  height: 70px;
+  background-color: #fff3e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 20px auto;
+  transition: background-color 0.3s;
+}
+
+.nemat-card:hover .nemat-icon {
+  background-color: #ffe0b2;
+}
+
+.nemat-card h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.nemat-card p {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.5;
+}
+
+.galereya {
+  width: 100%;
+  gap: 50px;
+}
+
+.galereya-text {
+  display: flex;
+  justify-content: center;
+  color: #e68a00;
+}
+
+.gallery-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 240px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    color: #ffffff;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h3 {
+    font-size: 20px;
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+.gallery-overlay p {
+    font-size: 14px;
+    margin: 0;
+    color: #e0e0e0;
+}
+
+footer{
+  width: 100%;
+  height:200px;
+  background-color: #666666;
+}
+
+.foot-ul {
+  display: flex;
+    list-style: none;
+    gap:20px;
+    padding: 0;
+    margin: 0;
+}
+
+.foot-ul a {
+    text-decoration: none; 
+    color: #bdc3c7; 
+    transition: color 0.3s ease, transform 0.3s ease; 
+    display: inline-block; 
+}
+
+.foot-ul a:hover {
+    color: #f39c12; 
+    transform: translateX(5px); 
+}
+.bilmadim{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+h1 span{
+  color:#e65100
+}
+
+.footer-bottom {
+    text-align: center; 
+    margin-top: 20px;   
+    color: #040505;   
+    font-size: 14px;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
